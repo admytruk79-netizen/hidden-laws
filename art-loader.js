@@ -4,7 +4,7 @@
   // backgrounds, and a mismatched query string here made the browser treat the two
   // references as different cache keys, downloading each ~1.2MB image twice per
   // homepage load instead of once.
-  const version='cinematic-20260925';
+  const version='cinematic-20261204';
   const assets={
     threshold:`/art/threshold.webp?v=${version}`,
     integration:`/art/integration.webp?v=${version}`,
